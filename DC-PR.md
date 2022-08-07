@@ -44,11 +44,18 @@ https://github.com/DataCoreSoftware/openzfs/pull/3
 #3 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was closed on 17 Sep 2021
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/3#partial-pull-merging)
 [ 1](https://github.com/DataCoreSoftware/openzfs/pull/3)
+
+Not merged - Skip since it touches common code
+
 https://github.com/DataCoreSoftware/openzfs/pull/2 
 #2 by [datacore-raj](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-raj) was merged on 3 Sep 2021
 • [Approved](https://github.com/DataCoreSoftware/openzfs/pull/2#partial-pull-merging)
 13 tasks
 [ 7](https://github.com/DataCoreSoftware/openzfs/pull/2)
+
+Add logs for module/zfs folder
+
+https://github.com/DataCoreSoftware/openzfs/pull/2/commits/6c01ded2572c23ff99b1a27d960e9e4994ee85d5
 
 Not merged - Skip for now!
 
