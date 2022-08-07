@@ -50,7 +50,7 @@ https://github.com/DataCoreSoftware/openzfs/pull/2
 13 tasks
 [ 7](https://github.com/DataCoreSoftware/openzfs/pull/2)
 
-Skip for now!
+Not merged - Skip for now!
 
 https://github.com/DataCoreSoftware/openzfs/pull/1
 #1 by [datacore-raj](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-raj) was merged on 10 Jun 2021
