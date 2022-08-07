@@ -102,6 +102,7 @@ https://github.com/DataCoreSoftware/openzfs/pull/36
 #36 by [datacore-skumar](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-skumar) was merged on 15 Mar
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/36#partial-pull-merging)
 
+!!!!! build failure? !!!!!!
 Not merged - Investigate Since they have Cmakelists for this item  
 !!!!! get PR !!!!!  
 https://github.com/DataCoreSoftware/openzfs/pull/35
