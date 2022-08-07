@@ -45,24 +45,18 @@ https://github.com/DataCoreSoftware/openzfs/pull/3
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/3#partial-pull-merging)
 [ 1](https://github.com/DataCoreSoftware/openzfs/pull/3)
 
-Not merged - Skip since it touches common code
-
+Not merged - Skip since it touches common code  
 https://github.com/DataCoreSoftware/openzfs/pull/2 
 #2 by [datacore-raj](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-raj) was merged on 3 Sep 2021
 • [Approved](https://github.com/DataCoreSoftware/openzfs/pull/2#partial-pull-merging)
 13 tasks
-[ 7](https://github.com/DataCoreSoftware/openzfs/pull/2)
-
-Add logs for module/zfs folder
-
+[ 7](https://github.com/DataCoreSoftware/openzfs/pull/2)  
+Add logs for module/zfs folder  
 https://github.com/DataCoreSoftware/openzfs/pull/2/commits/6c01ded2572c23ff99b1a27d960e9e4994ee85d5
 
-Not merged - Skip for now!
-
+Not merged - Skip for now!  
 https://github.com/DataCoreSoftware/openzfs/pull/1
 #1 by [datacore-raj](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-raj) was merged on 10 Jun 2021
-12 tasks
-
-Added python script to automate running ZTS for windows #1
-
+12 tasks  
+Added python script to automate running ZTS for windows #1  
 [62dfb2ce248fca34ca37f911e51b140fe0ee3dfd](https://github.com/DataCoreSoftware/openzfs/pull/1/commits/62dfb2ce248fca34ca37f911e51b140fe0ee3dfd)
