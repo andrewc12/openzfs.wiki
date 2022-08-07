@@ -49,6 +49,12 @@ https://github.com/DataCoreSoftware/openzfs/pull/2
 • [Approved](https://github.com/DataCoreSoftware/openzfs/pull/2#partial-pull-merging)
 13 tasks
 [ 7](https://github.com/DataCoreSoftware/openzfs/pull/2)
+
+
 https://github.com/DataCoreSoftware/openzfs/pull/1
 #1 by [datacore-raj](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-raj) was merged on 10 Jun 2021
 12 tasks
+
+Added python script to automate running ZTS for windows #1
+
+[62dfb2ce248fca34ca37f911e51b140fe0ee3dfd](https://github.com/DataCoreSoftware/openzfs/pull/1/commits/62dfb2ce248fca34ca37f911e51b140fe0ee3dfd)
