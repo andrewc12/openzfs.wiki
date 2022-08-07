@@ -139,11 +139,14 @@ https://github.com/DataCoreSoftware/openzfs/pull/27
 
 https://github.com/DataCoreSoftware/openzfs/pull/26
 #26 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 21 Dec 2021
-• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/26#partial-pull-merging)
+• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/26#partial-pull-merging)  
+changing the datatype of zfs_arc_meta_limit to uint64_t
 
+N/A - We're the origin  
 https://github.com/DataCoreSoftware/openzfs/pull/25
 #25 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 9 Dec 2021
-• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/25#partial-pull-merging)
+• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/25#partial-pull-merging)  
+Merge windows into datacore-windows branch
 
 Not merged - Investigate Since they have Cmakelists for this item  
 !!!!! get PR !!!!! 
