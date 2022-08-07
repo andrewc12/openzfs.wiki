@@ -146,6 +146,7 @@ https://github.com/DataCoreSoftware/openzfs/pull/25
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/25#partial-pull-merging)
 
 Not merged - Investigate Since they have Cmakelists for this item  
+!!!!! get PR !!!!! 
 https://github.com/DataCoreSoftware/openzfs/pull/24
 #24 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 16 Nov 2021
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/24#partial-pull-merging)  
