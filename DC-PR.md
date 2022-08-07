@@ -30,12 +30,18 @@ https://github.com/DataCoreSoftware/openzfs/pull/8
 https://github.com/DataCoreSoftware/openzfs/pull/7 
 #7 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 21 Sep 2021
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/7#partial-pull-merging)
+
+Not merged - Skip since were not doing DI 
 https://github.com/DataCoreSoftware/openzfs/pull/6 
 #6 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 20 Sep 2021
-• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/6#partial-pull-merging)
+• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/6#partial-pull-merging)  
+Added more traces around DI interface
+
+Not merged - Skip since it touches common code  
 https://github.com/DataCoreSoftware/openzfs/pull/5 
 #5 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 17 Sep 2021
-• [Approved](https://github.com/DataCoreSoftware/openzfs/pull/5#partial-pull-merging)
+• [Approved](https://github.com/DataCoreSoftware/openzfs/pull/5#partial-pull-merging)  
+added logs to help root-cause the occasional failure in vdev removal …
 
 Not merged - IOCTL stuff looks promising
 https://github.com/DataCoreSoftware/openzfs/pull/4 
