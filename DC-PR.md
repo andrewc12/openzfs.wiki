@@ -1,0 +1,54 @@
+https://github.com/DataCoreSoftware/openzfs/pull/18
+#18 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 28 Oct 2021
+• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/18#partial-pull-merging)
+https://github.com/DataCoreSoftware/openzfs/pull/17
+#17 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 28 Oct 2021
+• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/17#partial-pull-merging)
+https://github.com/DataCoreSoftware/openzfs/pull/16
+#16 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 25 Oct 2021
+https://github.com/DataCoreSoftware/openzfs/pull/15
+#15 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 22 Oct 2021
+• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/15#partial-pull-merging)
+https://github.com/DataCoreSoftware/openzfs/pull/14 
+#14 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 19 Oct 2021
+https://github.com/DataCoreSoftware/openzfs/pull/13 
+#13 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 19 Oct 2021
+• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/13#partial-pull-merging)
+https://github.com/DataCoreSoftware/openzfs/pull/12 
+#12 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 14 Oct 2021
+https://github.com/DataCoreSoftware/openzfs/pull/11 
+#11 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 14 Oct 2021
+https://github.com/DataCoreSoftware/openzfs/pull/10 
+#10 by [datacore-skumar](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-skumar) was merged on 7 Oct 2021
+• [Approved](https://github.com/DataCoreSoftware/openzfs/pull/10#partial-pull-merging)
+https://github.com/DataCoreSoftware/openzfs/pull/9 
+#9 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 5 Oct 2021
+• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/9#partial-pull-merging)
+https://github.com/DataCoreSoftware/openzfs/pull/8 
+#8 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 27 Sep 2021
+• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/8#partial-pull-merging)
+https://github.com/DataCoreSoftware/openzfs/pull/7 
+#7 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 21 Sep 2021
+• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/7#partial-pull-merging)
+https://github.com/DataCoreSoftware/openzfs/pull/6 
+#6 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 20 Sep 2021
+• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/6#partial-pull-merging)
+https://github.com/DataCoreSoftware/openzfs/pull/5 
+#5 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 17 Sep 2021
+• [Approved](https://github.com/DataCoreSoftware/openzfs/pull/5#partial-pull-merging)
+https://github.com/DataCoreSoftware/openzfs/pull/4 
+#4 by [datacore-raj](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-raj) was merged on 17 Sep 2021
+• [Approved](https://github.com/DataCoreSoftware/openzfs/pull/4#partial-pull-merging)
+[ 8](https://github.com/DataCoreSoftware/openzfs/pull/4)
+https://github.com/DataCoreSoftware/openzfs/pull/3 
+#3 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was closed on 17 Sep 2021
+• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/3#partial-pull-merging)
+[ 1](https://github.com/DataCoreSoftware/openzfs/pull/3)
+https://github.com/DataCoreSoftware/openzfs/pull/2 
+#2 by [datacore-raj](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-raj) was merged on 3 Sep 2021
+• [Approved](https://github.com/DataCoreSoftware/openzfs/pull/2#partial-pull-merging)
+13 tasks
+[ 7](https://github.com/DataCoreSoftware/openzfs/pull/2)
+https://github.com/DataCoreSoftware/openzfs/pull/1
+#1 by [datacore-raj](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-raj) was merged on 10 Jun 2021
+12 tasks
