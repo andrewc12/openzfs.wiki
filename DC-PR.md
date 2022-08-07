@@ -36,10 +36,16 @@ https://github.com/DataCoreSoftware/openzfs/pull/6
 https://github.com/DataCoreSoftware/openzfs/pull/5 
 #5 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 17 Sep 2021
 • [Approved](https://github.com/DataCoreSoftware/openzfs/pull/5#partial-pull-merging)
+
+Not merged - IOCTL stuff looks promising
 https://github.com/DataCoreSoftware/openzfs/pull/4 
 #4 by [datacore-raj](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-raj) was merged on 17 Sep 2021
 • [Approved](https://github.com/DataCoreSoftware/openzfs/pull/4#partial-pull-merging)
-[ 8](https://github.com/DataCoreSoftware/openzfs/pull/4)
+[ 8](https://github.com/DataCoreSoftware/openzfs/pull/4)  
+Adding zpool API to retrieve allocated and total size of a zpool  
+https://github.com/DataCoreSoftware/openzfs/pull/4/commits/437de6ac90d11a14806aa617e2192b2a2d4b1dac
+
+Not merged - Closed  
 https://github.com/DataCoreSoftware/openzfs/pull/3 
 #3 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was closed on 17 Sep 2021
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/3#partial-pull-merging)
