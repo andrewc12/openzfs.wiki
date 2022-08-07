@@ -148,6 +148,7 @@ https://github.com/DataCoreSoftware/openzfs/pull/25
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/25#partial-pull-merging)  
 Merge windows into datacore-windows branch
 
+PR sent
 Not merged - Investigate Since they have Cmakelists for this item  
 !!!!! get PR !!!!! 
 https://github.com/DataCoreSoftware/openzfs/pull/24
