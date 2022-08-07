@@ -116,31 +116,49 @@ https://github.com/DataCoreSoftware/openzfs/pull/32
 #32 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 23 Feb
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/32#partial-pull-merging)
 
+already merged - 
 https://github.com/DataCoreSoftware/openzfs/pull/31
 #31 by [datacore-senthil](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-senthil) was merged on 18 Feb
-• [Approved](https://github.com/DataCoreSoftware/openzfs/pull/31#partial-pull-merging)
+• [Approved](https://github.com/DataCoreSoftware/openzfs/pull/31#partial-pull-merging)  
+Import failure during disk removal  
+https://github.com/DataCoreSoftware/openzfs/pull/31/commits/f8f0331f03ac511e0a950794ad69c324e2788118
 
+
+Not merged - Investigate if we want this
 https://github.com/DataCoreSoftware/openzfs/pull/30
 #30 by [arun-kv](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Aarun-kv) was merged on 14 Feb
-• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/30#partial-pull-merging)
+• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/30#partial-pull-merging)  
+Enabled 'FILE_SHARE_WRITE' for vdevs  
+https://github.com/DataCoreSoftware/openzfs/pull/30/commits/f250e45a688865cdfeb1dcdf3f79344789a8a392
 
+
+
+N/A - We're the origin  
 https://github.com/DataCoreSoftware/openzfs/pull/29
 #29 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 9 Feb
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/29#partial-pull-merging)
 
+N/A - We're the origin  
 https://github.com/DataCoreSoftware/openzfs/pull/28
 #28 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 12 Jan
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/28#partial-pull-merging)
 
+
+Not merged - Skip since Datacore internal  
 https://github.com/DataCoreSoftware/openzfs/pull/27
 #27 by [datacore-senthil](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-senthil) was merged on 6 Jan
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/27#partial-pull-merging)
-13 tasks
+13 tasks  
+ZFS min memory limit is changed to 1.5 GB same like in datacore-sds
 
+
+Already merged
 https://github.com/DataCoreSoftware/openzfs/pull/26
 #26 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 21 Dec 2021
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/26#partial-pull-merging)  
-changing the datatype of zfs_arc_meta_limit to uint64_t
+changing the datatype of zfs_arc_meta_limit to uint64_t  
+https://github.com/DataCoreSoftware/openzfs/pull/26/commits/283b793ebb7739315d2fa5a209a84d02dabfc9cf
+
 
 N/A - We're the origin  
 https://github.com/DataCoreSoftware/openzfs/pull/25
