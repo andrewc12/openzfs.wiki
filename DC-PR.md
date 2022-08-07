@@ -85,23 +85,42 @@ https://github.com/DataCoreSoftware/openzfs/pull/43
 https://github.com/DataCoreSoftware/openzfs/pull/42
 #42 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 1 Apr
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/42#partial-pull-merging)
+
+
+
 https://github.com/DataCoreSoftware/openzfs/pull/41
 #41 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 28 Mar
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/41#partial-pull-merging)
+
+
+Not merged - Investigate if we want this  
 https://github.com/DataCoreSoftware/openzfs/pull/40
 #40 by [datacore-skumar](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-skumar) was merged on 18 Mar
-• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/40#partial-pull-merging)
+• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/40#partial-pull-merging)  
+IOCTL to fetch IOPS and read/write bytes of a zpool  
+https://github.com/DataCoreSoftware/openzfs/pull/40/commits/35be05171dcce5e35b9db880f7f00a74b2de9895
+
+
+
+Closed
 https://github.com/DataCoreSoftware/openzfs/pull/39
 #39 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was closed on 9 Apr
-• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/39#partial-pull-merging)
+• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/39#partial-pull-merging)  
+lookasidelist cache for abd_chunk_cache
+
+Already merged /Superseded  
 https://github.com/DataCoreSoftware/openzfs/pull/38
-#38 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 16 Mar
+#38 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 16 Mar  
+changed zfs_wrlog_data_max parameter to uint64_t
+
+N/A
 https://github.com/DataCoreSoftware/openzfs/pull/37
 #37 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 16 Mar
+
+Not merged - Skip since Datacore internal  
 https://github.com/DataCoreSoftware/openzfs/pull/36
 #36 by [datacore-skumar](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-skumar) was merged on 15 Mar
-• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/36#partial-pull-merging)
-
+• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/36#partial-pull-merging)  
 
 PR sent  
 !!!!! build failure? my fualt had to clean !!!!!!  
