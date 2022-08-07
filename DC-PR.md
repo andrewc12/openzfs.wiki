@@ -145,23 +145,30 @@ https://github.com/DataCoreSoftware/openzfs/pull/25
 #25 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 9 Dec 2021
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/25#partial-pull-merging)
 
+Not merged - Investigate Since they have Cmakelists for this item  
 https://github.com/DataCoreSoftware/openzfs/pull/24
 #24 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 16 Nov 2021
-• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/24#partial-pull-merging)
+• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/24#partial-pull-merging)  
+add file version to raidz_test.exe
 
+Not merged - Skip since Datacore internal  
 https://github.com/DataCoreSoftware/openzfs/pull/23
 #23 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 15 Nov 2021
-• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/23#partial-pull-merging)
+• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/23#partial-pull-merging)  
+changing the build output dir structure same as ZFSin
 
+Not merged - Do PR  
 https://github.com/DataCoreSoftware/openzfs/pull/22
 #22 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 16 Nov 2021
-• [Approved](https://github.com/DataCoreSoftware/openzfs/pull/22#partial-pull-merging)
+• [Approved](https://github.com/DataCoreSoftware/openzfs/pull/22#partial-pull-merging)  
+added kstat support for tunable zfs_removal_suspend_progress  
+https://github.com/DataCoreSoftware/openzfs/pull/22/commits/be0485ccfa476f7d48b5f10b7b4d5eb5ae1d0b52
 
 Not merged - Do PR  
 https://github.com/DataCoreSoftware/openzfs/pull/21
 #21 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 12 Nov 2021
-• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/21#partial-pull-merging)
-Inf2Cat.exe sometimes throws error during build
+• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/21#partial-pull-merging)  
+Inf2Cat.exe sometimes throws error during build  
 https://github.com/DataCoreSoftware/openzfs/pull/21/commits/5a4d5b68b98619742c0c2655f094ceb7f0388f89
 
 Not merged - Looks interesting  
