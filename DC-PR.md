@@ -101,22 +101,37 @@ https://github.com/DataCoreSoftware/openzfs/pull/37
 https://github.com/DataCoreSoftware/openzfs/pull/36
 #36 by [datacore-skumar](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-skumar) was merged on 15 Mar
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/36#partial-pull-merging)
+
+Not merged - Investigate Since they have Cmakelists for this item  
+!!!!! get PR !!!!!  
 https://github.com/DataCoreSoftware/openzfs/pull/35
 #35 by [datacore-pnikhil](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-pnikhil) was merged on 14 Mar
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/35#partial-pull-merging)
-[ 2](https://github.com/DataCoreSoftware/openzfs/pull/35)
+[ 2](https://github.com/DataCoreSoftware/openzfs/pull/35)  
+ZDB -d option issue resolved  
+https://github.com/DataCoreSoftware/openzfs/pull/35/commits/b8ef7318d2b95ca6c45c889bbb457c1903ff0f13
+
+
+N/A - We're the origin  
 https://github.com/DataCoreSoftware/openzfs/pull/34
 #34 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 2 Mar
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/34#partial-pull-merging)
+
+Not merged - Investigate if we want this  
 https://github.com/DataCoreSoftware/openzfs/pull/33
 #33 by [datacore-skumar](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-skumar) was merged on 25 Feb
-• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/33#partial-pull-merging)
+• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/33#partial-pull-merging)  
+Duplicate ZFSin controllers in device manager  
+https://github.com/DataCoreSoftware/openzfs/pull/33/commits/d4007a884e4a2e086ab914759495753769974aac
 
+
+already merged  
 https://github.com/DataCoreSoftware/openzfs/pull/32
 #32 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 23 Feb
-• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/32#partial-pull-merging)
+• [Review required](https://github.com/DataCoreSoftware/openzfs/pull/32#partial-pull-merging)  
+changed the datatype of zfs parameters which must be uint64  
 
-already merged - 
+already merged
 https://github.com/DataCoreSoftware/openzfs/pull/31
 #31 by [datacore-senthil](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-senthil) was merged on 18 Feb
 • [Approved](https://github.com/DataCoreSoftware/openzfs/pull/31#partial-pull-merging)  
