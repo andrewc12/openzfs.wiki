@@ -92,13 +92,13 @@ https://github.com/DataCoreSoftware/openzfs/pull/47
 https://github.com/DataCoreSoftware/openzfs/pull/46
 #46 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 21 Apr
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/46#partial-pull-merging)
-https://github.com/DataCoreSoftware/openzfs/pull/45
 
+https://github.com/DataCoreSoftware/openzfs/pull/45
 #45 by [datacore-skumar](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-skumar) was merged on 21 Apr
 • [Approved](https://github.com/DataCoreSoftware/openzfs/pull/45#partial-pull-merging)
 [ 1](https://github.com/DataCoreSoftware/openzfs/pull/45)
-https://github.com/DataCoreSoftware/openzfs/pull/44
 
+https://github.com/DataCoreSoftware/openzfs/pull/44
 #44 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 19 Apr
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/44#partial-pull-merging)
 
