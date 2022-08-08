@@ -70,25 +70,37 @@ https://github.com/DataCoreSoftware/openzfs/pull/51
 #51 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 9 May
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/51#partial-pull-merging)
 
+
+Already merged
 https://github.com/DataCoreSoftware/openzfs/pull/50
 #50 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 2 May
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/50#partial-pull-merging)
+Cancel the bsd-timers before driver unload #50
 
+Not merged - IOCTL stuff looks promising
 https://github.com/DataCoreSoftware/openzfs/pull/49
 #49 by [datacore-skumar](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-skumar) was merged on 22 Apr
 • [Approved](https://github.com/DataCoreSoftware/openzfs/pull/49#partial-pull-merging)
+IOCTL update #49
+https://github.com/DataCoreSoftware/openzfs/pull/49/commits/e3b3b82319966b946f0ebf1005c23e95315b6799
 
+Not merged - Closed  
 https://github.com/DataCoreSoftware/openzfs/pull/48
 #48 by [datacore-skumar](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-skumar) was closed on 5 May
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/48#partial-pull-merging)
 [ 1](https://github.com/DataCoreSoftware/openzfs/pull/48)
 
 
+!!!!! big change, send upstream !!!!!
+Not merged - Investigate if we want this  
 https://github.com/DataCoreSoftware/openzfs/pull/47
 #47 by [datacore-jsharma](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-jsharma) was merged on 29 Apr
 • [Approved](https://github.com/DataCoreSoftware/openzfs/pull/47#partial-pull-merging)
 11 tasks
 [ 13](https://github.com/DataCoreSoftware/openzfs/pull/47)
+Integrating ISA-L changes into openzfs 2.0 ZFS-1091 #47
+
+
 
 Already merged
 https://github.com/DataCoreSoftware/openzfs/pull/46
