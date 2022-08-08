@@ -83,20 +83,26 @@ https://github.com/DataCoreSoftware/openzfs/pull/48
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/48#partial-pull-merging)
 [ 1](https://github.com/DataCoreSoftware/openzfs/pull/48)
 
+
 https://github.com/DataCoreSoftware/openzfs/pull/47
 #47 by [datacore-jsharma](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-jsharma) was merged on 29 Apr
 • [Approved](https://github.com/DataCoreSoftware/openzfs/pull/47#partial-pull-merging)
 11 tasks
 [ 13](https://github.com/DataCoreSoftware/openzfs/pull/47)
 
+Already merged
 https://github.com/DataCoreSoftware/openzfs/pull/46
 #46 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 21 Apr
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/46#partial-pull-merging)
 
+
+Not merged - Investigate if we want this  
 https://github.com/DataCoreSoftware/openzfs/pull/45
 #45 by [datacore-skumar](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-skumar) was merged on 21 Apr
 • [Approved](https://github.com/DataCoreSoftware/openzfs/pull/45#partial-pull-merging)
 [ 1](https://github.com/DataCoreSoftware/openzfs/pull/45)
+ILDC Performance Metrics IOCTL #45
+https://github.com/DataCoreSoftware/openzfs/pull/45/commits/55a05ea1950f1631a902d4cf376fe1af1685b798
 
 Already merged
 https://github.com/DataCoreSoftware/openzfs/pull/44
