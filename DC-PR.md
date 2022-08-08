@@ -98,24 +98,32 @@ https://github.com/DataCoreSoftware/openzfs/pull/45
 • [Approved](https://github.com/DataCoreSoftware/openzfs/pull/45#partial-pull-merging)
 [ 1](https://github.com/DataCoreSoftware/openzfs/pull/45)
 
+Already merged
 https://github.com/DataCoreSoftware/openzfs/pull/44
 #44 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 19 Apr
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/44#partial-pull-merging)
+unlock the io buffer in the MDL before freeing it (#87) #44
 
 
+
+Not merged - Investigate if we want this  
 https://github.com/DataCoreSoftware/openzfs/pull/43
 #43 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 9 Apr
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/43#partial-pull-merging)
+increased the zvol taskq threads to 32 as in ZFSin #43
+https://github.com/DataCoreSoftware/openzfs/pull/43/commits/731d5de38ac5c52cc38bf6204f5134038d899ce6
 
+Already merged
 https://github.com/DataCoreSoftware/openzfs/pull/42
 #42 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 1 Apr
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/42#partial-pull-merging)
+merging the commits from upstream which reduces the lock contention in vdev_queue. #42
 
-
-
+Already merged
 https://github.com/DataCoreSoftware/openzfs/pull/41
 #41 by [datacore-rm](https://github.com/DataCoreSoftware/openzfs/issues?q=is%3Apr+author%3Adatacore-rm) was merged on 28 Mar
 • [Review required](https://github.com/DataCoreSoftware/openzfs/pull/41#partial-pull-merging)
+Merge lookasidelist and kstat #41
 
 
 Not merged - Investigate if we want this  
