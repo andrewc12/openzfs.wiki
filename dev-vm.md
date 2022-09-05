@@ -29,3 +29,20 @@ can't bCDEDIT
 You don't need to deploy oPENZfS
 
 You can just attach the kERNEL debugger
+
+
+
+
+
+
+
+https://github.com/actions/runner-images/blob/main/images/win/scripts/Installers/Install-VS.ps1
+
+
+https://github.com/actions/runner-images/blob/main/images/win/scripts/Installers/Install-WDK.ps1
+
+
+
+
+
+
