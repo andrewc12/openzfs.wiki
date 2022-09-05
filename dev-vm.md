@@ -21,3 +21,11 @@ this failure means Secure BoOT IS on
 
 https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/setting-up-a-network-debugging-connection#setting-up-the-target-computer
 can't bCDEDIT 
+
+
+
+
+
+You don't need to deploy oPENZfS
+
+You can just attach the kERNEL debugger
