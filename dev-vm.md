@@ -6,14 +6,18 @@ https://wiki.osdev.org/Intel_Ethernet_i217#:~:text=%23define%20E1000_DEV%20%20%2
 ](https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/supported-ethernet-nics-for-network-kernel-debugging-in-windows-10-2004#xml-supported-nic-list)
 
 0x8086  intel
+
 0x100E  e1000
+
 nic is supprrted
 
 
 
 When provisioning 
+
 Configuring computer settings (possible reboot) 
-this error means Secure BoOT IS on 
+
+this failure means Secure BoOT IS on 
 
 https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/setting-up-a-network-debugging-connection#setting-up-the-target-computer
 can't bCDEDIT 
