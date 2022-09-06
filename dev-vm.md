@@ -65,3 +65,8 @@ Idea from
 
 https://www.linux-kvm.org/page/WindowsGuestDrivers/GuestDebugging
 
+
+
+
+
+If your installing the vs, SDK and wdk on your pc you might need to uninstall other versions of vs and SDK if you get errors from the remote debugging plugin
