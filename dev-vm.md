@@ -50,6 +50,8 @@ https://github.com/actions/runner-images/blob/main/images/win/scripts/Installers
 
 On KVM it seems to just crash after setting up kernel debugging
 
+So maybe setup serial
+
 https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/setting-up-a-network-debugging-connection-automatically
 
 https://docs.microsoft.com/en-us/windows-hardware/drivers/devtest/bcdedit--dbgsettings
