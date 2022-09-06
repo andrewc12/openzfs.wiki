@@ -46,3 +46,20 @@ https://github.com/actions/runner-images/blob/main/images/win/scripts/Installers
 
 
 
+
+
+On KVM it seems to just crash after setting up kernel debugging
+
+https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/setting-up-a-network-debugging-connection-automatically
+
+https://docs.microsoft.com/en-us/windows-hardware/drivers/devtest/bcdedit--dbgsettings
+
+
+https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/setting-up-a-null-modem-cable-connection
+
+
+Idea from
+
+
+https://www.linux-kvm.org/page/WindowsGuestDrivers/GuestDebugging
+
