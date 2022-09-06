@@ -66,7 +66,36 @@ Idea from
 https://www.linux-kvm.org/page/WindowsGuestDrivers/GuestDebugging
 
 
+https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/attaching-to-a-virtual-machine--kernel-mode-
 
+
+bcdedit /debug on
+
+bcdedit /dbgsettings serial debugport:n baudrate:115200
+
+where n is the number of a COM port on the virtual machine.
+
+
+
+
+
+
+https://lukas.zapletalovi.com/2018/02/accessing-libvirt-vms-via-telnet.html
+
+
+
+https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/virtualization_administration_guide/sub-section-libvirt-dom-xml-devices-host-interface
+
+
+
+Or as a TCP server waiting for a client connection.
+                        <devices>
+                           <serial type="tcp">
+                              <source mode="bind" host="127.0.0.1" service="2445"/>
+                              <protocol type="raw"/>
+                              <target port="1"/>
+                           </serial>
+                        </devices>
 
 
 If your installing the vs, SDK and wdk on your pc you might need to uninstall other versions of vs and SDK if you get errors from the remote debugging plugin
